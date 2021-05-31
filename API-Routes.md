@@ -15,3 +15,8 @@ This React app uses the following API routes within it React-Redux store to mana
   + ```GET /api/recipes/:id``` - Get a specific recipe by id
   + ```PUT /api/recipes/:id``` - Update a recipe
   + ```POST /api/recipes``` - Create a recipe
+  + ```DELETE /api/recipes/:id``` - Delete a recipe
+
+## Search
+
+  + ```POST /api/search``` - Submit search form
