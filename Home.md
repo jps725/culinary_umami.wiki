@@ -3,7 +3,7 @@ Welcome to the culinary_umami wiki!
 ## [Feature List](./feature-list)
 List of MVP features
 
-##[User Stories](./user-stories)
+## [User Stories](./user-stories)
 List of user stories for each feature
 
 ## [Database Schema](./database-schema)
