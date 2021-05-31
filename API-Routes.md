@@ -1,0 +1,17 @@
+This React app uses the following API routes within it React-Redux store to manage interactions with the Flask backend to allow for dynamically updated content.
+
+## User Authorization
+
+  + ```GET /api/auth``` - Authorize user
+  + ```PUT /api/auth``` - Update user account info
+  + ```POST /api/auth/login``` - Login to account
+  + ```GET /api/auth/logout``` - Logout of account
+  + ```POST /api/auth/signup``` - Sign up for account 
+  + ```GET /api/auth/unauthorized``` - Flask-login authentication failure
+
+## Recipes
+
+  + ```GET /api/recipes``` - Get all recipes
+  + ```GET /api/recipes/:id``` - Get a specific recipe by id
+  + ```PUT /api/recipes/:id``` - Update a recipe
+  + ```POST /api/recipes``` - Create a recipe
