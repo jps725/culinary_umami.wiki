@@ -16,3 +16,10 @@
 
 ## Random Recipe
   * A random recipe will be displayed from the database given a set of criteria (season, vegetable, and/or protein)
+
+## Comments
+  
+  * A logged in user can comment and rate a recipe
+  * A logged in user can update a comment or rating
+  * A logged in user can delete a comment or rating
+  * Any user may read the reviews and rating for a recipe
