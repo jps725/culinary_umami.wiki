@@ -9,14 +9,10 @@
   * A logged in user may like a recipe.
   * A logged in user may remove a like from a recipe.
 
-## Recipe Recommendation Engine
-
-  * A logged in user will see a display of recommended recipes.
-  * Recommended recipes will be generated base on weighing the likes for previous recipes.
-
 ## Search
 
-  * User can search for recipes base on name, ingredient, cuisine, or season
+  * User can search for recipes base on name, ingredient, cuisine
+  * A user can use the visual search to drag and drop ingredients to refine the search.
 
 ## Random Recipe
   * A random recipe will be displayed from the database given a set of criteria (season, vegetable, and/or protein)
