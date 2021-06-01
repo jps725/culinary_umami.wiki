@@ -16,9 +16,6 @@ Culinary Umami is a recipe search and management app. User can create new recipe
   * User can search for recipes base on name, ingredient, cuisine
   * A user can use the visual search to drag and drop ingredients to refine the search.
 
-## Random Recipe
-  * A random recipe will be displayed from the database given a set of criteria (season, vegetable, and/or protein)
-
 ## Comments
   
   * A logged in user can comment and rate a recipe
@@ -29,3 +26,4 @@ Culinary Umami is a recipe search and management app. User can create new recipe
 ## Bonus Features
 
   * Recommendation engine to generate a list of recommended recipes based on recipe likes, and weighing the ingredients and cuisine to search and display.
+  * Random recipe generator based on inputs of ingredients, cuisine, season.
