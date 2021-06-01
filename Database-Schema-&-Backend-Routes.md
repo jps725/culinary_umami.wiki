@@ -1,6 +1,6 @@
 This React app uses the following API routes within it React-Redux store to manage interactions with the Flask backend to allow for dynamically updated content.
 
-![database schema](https://i.ibb.co/n38CcDQ/culinary-umami-db-schema-update.png)
+![database schema](https://github.com/jps725/culinary_umami/blob/main/images/culinary-umami-db-schema-3.png)
 
 
 
