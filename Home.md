@@ -6,10 +6,8 @@ List of MVP features
 ## [User Stories](./user-stories)
 List of user stories for each feature
 
-## [Database Schema](./database-schema)
-Table layout of database columns, requirements, and references
-
-## [API Documentation](./api-documentation)
+## [Database Schema](./Database-Schema-&-Backend-Routes)
+Table layout of database columns, requirements, and references.
 API routes that send JSON from the Flask backend to the React frontend.
 
 ## [React Routes](./react-routes)
