@@ -1,5 +1,9 @@
 This React app uses the following API routes within it React-Redux store to manage interactions with the Flask backend to allow for dynamically updated content.
 
+![database schema](https://i.ibb.co/61Qzk0R/culianary-umami-db-schema.png)
+
+
+
 ## User Authorization
 
   + ```GET /api/auth``` - Authorize user
