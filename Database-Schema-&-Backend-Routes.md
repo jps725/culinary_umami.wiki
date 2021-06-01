@@ -20,3 +20,10 @@ This React app uses the following API routes within it React-Redux store to mana
 ## Search
 
   + ```POST /api/search``` - Submit search form
+
+## Comments
+
+  + ```GET /api/recipes/:id/comments``` - Get all comments for a specific recipe
+  + ```PUT /api/recipes/:id/comments/:id``` - Update a comment for a recipe
+  + ```POST /api/recipes/:id/comments``` - Add a comment for a recipe
+  + ```DELETE /api/recipes/:id/comments/:id``` - Delete a comment for a recipe
