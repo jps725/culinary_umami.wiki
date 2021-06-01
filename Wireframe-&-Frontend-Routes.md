@@ -31,3 +31,9 @@ This page will display the dynamic drag and drop search
 This page will display the results of the search
 
   * `GET /search/recipes`
+
+
+## Wireframes
+
+### Splash Page
+[Splash Page](https://github.com/jps725/culinary_umami/blob/main/images/wireframes/culinary-umami-splash-page.png)
