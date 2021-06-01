@@ -6,12 +6,6 @@ This page will display relevant recipes to the current season
 
   * `GET /`
 
-### `/random`
-
-This page will display the random recipe generator
-
-  * `GET /random`
-
 ### `/recipes/:id`
 
 This page will display a recipe and all of it's details
