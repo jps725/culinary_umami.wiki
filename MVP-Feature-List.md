@@ -7,6 +7,12 @@ Culinary Umami is a recipe search and management app. User can create new recipe
   * A logged in user may edit one of their own created recipes.
   * A logged in user may delete one of their own created recipes.
 
+## Profile
+  * A logged in user may view details of their profile, recipes commented on, saved recipes, and created recipes
+  * A logged in user may upload profile images to their account
+  * A logged in user may edit their profile and its contents.
+
+
 ## Search
 
   * User can search for recipes base on name, ingredient, cuisine
