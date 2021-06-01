@@ -10,6 +10,6 @@ List of user stories for each feature
 Table layout of database columns, requirements, and references.
 API routes that send JSON from the Flask backend to the React frontend.
 
-## [React Routes](./react-routes)
+## [Wireframe & Frontend Routes](./Wireframe-&-Frontend-Routes)
 Frontend routes that React will render specific components and content for each route.
 
