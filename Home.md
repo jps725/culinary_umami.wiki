@@ -1,6 +1,6 @@
 Welcome to the culinary_umami wiki!
 
-## [Feature List](./feature-list)
+## [MVP Feature List](./feature-list)
 List of MVP features
 
 ## [User Stories](./user-stories)
