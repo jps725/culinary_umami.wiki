@@ -42,7 +42,7 @@ This page will display the results of the search
 ![Search Page](https://github.com/jps725/culinary_umami/blob/main/images/wireframes/culinary-umami-search-page.png)
 
 ### Recipes Display Page
-![Recipes Page] (https://github.com/jps725/culinary_umami/blob/main/images/wireframes/culinary-umami-recipes-page.png)
+![Recipes Page](https://github.com/jps725/culinary_umami/blob/main/images/wireframes/culinary-umami-recipes-page.png)
 
 ### Individual Recipe Page
 ![Ind Recipe Page](https://github.com/jps725/culinary_umami/blob/main/images/wireframes/culinary-umami-recipe-id-page.png)
