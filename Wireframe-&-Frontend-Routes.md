@@ -36,4 +36,4 @@ This page will display the results of the search
 ## Wireframes
 
 ### Splash Page
-[Splash Page](https://github.com/jps725/culinary_umami/blob/main/images/wireframes/culinary-umami-splash-page.png)
+![Splash Page](https://github.com/jps725/culinary_umami/blob/main/images/wireframes/culinary-umami-splash-page.png)
